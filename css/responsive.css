@@ -1,0 +1,125 @@
+/* ==========================================================================
+   SkillSwap – Responsive Breakpoints (Laptops, Tablets & Mobile Phones)
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .cards-grid,
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filter-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid,
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 880px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-banner {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 32px 22px;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-lg);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px 20px 20px;
+    gap: 6px;
+    display: none;
+    z-index: 99;
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 11px 14px;
+    border-radius: var(--radius-md);
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .cards-grid,
+  .categories-grid,
+  .filter-controls,
+  .form-grid,
+  .kpi-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-banner {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .auth-card {
+    padding: 24px 20px;
+  }
+
+  .dashboard-hero {
+    padding: 22px 20px;
+  }
+
+  .dashboard-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .completion-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .user-pill .user-pill-name {
+    display: none;
+  }
+
+  .request-card {
+    padding: 18px 16px;
+  }
+
+  .toast-container {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}

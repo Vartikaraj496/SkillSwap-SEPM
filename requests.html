@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning Requests &ndash; SkillSwap</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Learning Requests &amp; Exchanges</h1>
+          <p class="page-subtitle">Manage incoming requests, track sent requests, complete swaps, and review your learning partners.</p>
+        </div>
+        <a href="explore.html" class="btn btn-primary">Find New Partners</a>
+      </div>
+
+      <div id="requests-tabs" class="tabs" role="tablist"></div>
+      <section id="requests-list" class="request-list"></section>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/matching.js"></script>
+  <script src="js/notifications.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/requests.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      window.SkillSwapRequests.initRequestsPage();
+    });
+  </script>
+</body>
+</html>
